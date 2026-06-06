@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# editor / OS
+.DS_Store
+Thumbs.db
+*.local
+
+# env files
+.env
+.env.*
+!.env.example
+
+# 临时脚本
+encode.cjs
+
+# 注意：public/music/ 里的音频文件需要提交到 git
+# 才能在 Vercel 上部署，不要在这里忽略它们
