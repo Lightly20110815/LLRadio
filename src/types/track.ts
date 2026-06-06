@@ -6,4 +6,5 @@ export type Track = {
   album?: string;
   duration?: number;
   coverUrl?: string | null;
+  lrcUrl?: string | null;
 };

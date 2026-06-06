@@ -2,6 +2,7 @@ import { Music2, Play, RotateCcw, RotateCw, Trash2 } from 'lucide-react';
 import { useCallback, useMemo, useState } from 'react';
 import { ContextMenu, type ContextMenuItem } from './components/ContextMenu';
 import { IconButton } from './components/IconButton';
+import { Lyrics } from './components/Lyrics';
 import { PlaybackControls } from './components/PlaybackControls';
 import { ProgressBar } from './components/ProgressBar';
 import { TrackArtwork } from './components/TrackArtwork';
@@ -122,6 +123,12 @@ function App() {
             )}
           </div>
         </div>
+
+        <Lyrics
+          lrcUrl={player.currentTrack?.lrcUrl}
+          currentTime={player.currentTime}
+          onSeek={player.seekTo}
+        />
 
         <div className="transport">
           <ProgressBar

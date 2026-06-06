@@ -146,6 +146,11 @@ async function scanDir(parseFile, dir, relParts = []) {
     // ── Priority 3: sibling image ────────────────────────────────
     if (!coverFile) coverFile = findSiblingCover(dir, baseName);
 
+    // ── LRC lyrics ───────────────────────────────────────────────
+    const lrcFile = fs.existsSync(path.join(dir, baseName + '.lrc'))
+      ? baseName + '.lrc'
+      : null;
+
     // ── Priority 4: filename parsing ─────────────────────────────
     if (!title || !artist) {
       const parsed = parseFilename(entry.name);
@@ -160,6 +165,7 @@ async function scanDir(parseFile, dir, relParts = []) {
       artist,
       album:    album || undefined,
       coverUrl: coverFile ? toUrl([...relParts, coverFile]) : null,
+      lrcUrl:   lrcFile   ? toUrl([...relParts, lrcFile])   : null,
     });
   }
 
@@ -199,7 +205,8 @@ async function main() {
   console.log(`\n✓ manifest.json → ${tracks.length} 首曲目`);
   for (const [i, t] of tracks.entries()) {
     const cover = t.coverUrl ? '🖼' : '  ';
-    console.log(`  ${cover} ${String(i + 1).padStart(3)}. ${t.artist} — ${t.title}${t.album ? ` (${t.album})` : ''}`);
+    const lrc   = t.lrcUrl   ? '📝' : '  ';
+    console.log(`  ${cover}${lrc} ${String(i + 1).padStart(3)}. ${t.artist} — ${t.title}${t.album ? ` (${t.album})` : ''}`);
   }
 }
 
