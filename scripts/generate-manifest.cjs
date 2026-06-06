@@ -147,9 +147,17 @@ async function scanDir(parseFile, dir, relParts = []) {
     if (!coverFile) coverFile = findSiblingCover(dir, baseName);
 
     // ── LRC lyrics ───────────────────────────────────────────────
-    const lrcFile = fs.existsSync(path.join(dir, baseName + '.lrc'))
+    let lrcFile = fs.existsSync(path.join(dir, baseName + '.lrc'))
       ? baseName + '.lrc'
       : null;
+    
+    // Fallback: If no exact match but there's exactly 1 .lrc file in the dir, use it
+    if (!lrcFile) {
+      const allLrc = entries.filter(e => e.isFile() && e.name.toLowerCase().endsWith('.lrc'));
+      if (allLrc.length === 1) {
+        lrcFile = allLrc[0].name;
+      }
+    }
 
     // ── Priority 4: filename parsing ─────────────────────────────
     if (!title || !artist) {
