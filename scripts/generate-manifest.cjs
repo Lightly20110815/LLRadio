@@ -115,15 +115,22 @@ async function scanDir(parseFile, dir, relParts = []) {
     let title    = '';
     let artist   = '';
     let album    = '';
+    let duration;
     let coverFile = null;
 
     // ── Priority 1: embedded tags ────────────────────────────────
     if (parseFile) {
       try {
-        const { common } = await parseFile(filePath);
+        const { common, format } = await parseFile(filePath);
         title  = common.title       ?? '';
         artist = common.artist      ?? common.albumartist ?? '';
         album  = common.album       ?? '';
+        if (Number.isFinite(format.duration) && format.duration > 0) {
+          duration = Number(format.duration.toFixed(3));
+        } else if (Number.isFinite(format.bitrate) && format.bitrate > 0) {
+          // Some short CBR MP3 files omit a usable duration index.
+          duration = Number(((fs.statSync(filePath).size * 8) / format.bitrate).toFixed(3));
+        }
 
         if (common.picture?.length) {
           coverFile = saveEmbeddedCover(common.picture, dir, baseName);
@@ -172,6 +179,7 @@ async function scanDir(parseFile, dir, relParts = []) {
       title,
       artist,
       album:    album || undefined,
+      duration,
       coverUrl: coverFile ? toUrl([...relParts, coverFile]) : null,
       lrcUrl:   lrcFile   ? toUrl([...relParts, lrcFile])   : null,
     });

@@ -3,8 +3,19 @@ import type { Track } from '../types/track';
 
 const SEEK_STEP_SECONDS = 5;
 
+export type PlaybackMode = 'sequential' | 'list-loop' | 'single-loop';
+
+function nextPlaybackMode(mode: PlaybackMode): PlaybackMode {
+  switch (mode) {
+    case 'sequential': return 'list-loop';
+    case 'list-loop': return 'single-loop';
+    case 'single-loop': return 'sequential';
+  }
+}
+
 type Manifest = {
-  tracks: Omit<Track, 'duration'>[];
+  tracks: Track[];
+  generated?: string;
 };
 
 export type AudioPlayerState = {
@@ -19,6 +30,10 @@ export type AudioPlayerState = {
   currentTime: number;
   libraryReady: boolean;
   libraryEmpty: boolean;
+  lyricsRevision: number;
+  playbackMode: PlaybackMode;
+  volume: number;
+  isMuted: boolean;
   togglePlay: () => void;
   playTrackAt: (index: number) => void;
   playPrevious: () => void;
@@ -26,6 +41,9 @@ export type AudioPlayerState = {
   seekTo: (time: number) => void;
   seekBy: (delta: number) => void;
   removeTrack: (index: number) => void;
+  cyclePlaybackMode: () => void;
+  setVolume: (volume: number) => void;
+  toggleMute: () => void;
 };
 
 function getMediaErrorMessage(error: MediaError | null): string {
@@ -50,33 +68,72 @@ export function useAudioPlayer(): AudioPlayerState {
   const [currentTime, setCurrentTime] = useState(0);
   const [libraryReady, setLibraryReady] = useState(false);
   const [libraryEmpty, setLibraryEmpty] = useState(false);
+  const [lyricsRevision, setLyricsRevision] = useState(0);
+  const [volume, setVolumeState] = useState(() => {
+    const saved = parseFloat(localStorage.getItem('llradio-volume') ?? '');
+    return Number.isFinite(saved) ? Math.max(0, Math.min(1, saved)) : 0.75;
+  });
+  const [isMuted, setIsMuted] = useState(() => {
+    return localStorage.getItem('llradio-muted') === 'true';
+  });
 
   const shouldAutoPlayRef = useRef(false);
   const currentIndexRef = useRef(0);
+  const [playbackMode, setPlaybackMode] = useState<PlaybackMode>('sequential');
+  const playbackModeRef = useRef<PlaybackMode>('sequential');
   const tracksRef = useRef<Track[]>([]);
+  const manifestVersionRef = useRef<string | undefined>(undefined);
 
   useEffect(() => { currentIndexRef.current = currentIndex; }, [currentIndex]);
+  useEffect(() => { playbackModeRef.current = playbackMode; }, [playbackMode]);
   useEffect(() => { tracksRef.current = tracks; }, [tracks]);
 
   const currentTrack = tracks[currentIndex];
 
-  // ── Fetch manifest on mount ───────────────────────────────────────
-  useEffect(() => {
-    fetch('/music/manifest.json')
-      .then(res => {
-        if (!res.ok) throw new Error('not found');
-        return res.json() as Promise<Manifest>;
-      })
-      .then(manifest => {
-        setTracks(manifest.tracks);
-        setLibraryEmpty(manifest.tracks.length === 0);
-        setLibraryReady(true);
-      })
-      .catch(() => {
-        setLibraryReady(true);
-        setLibraryEmpty(true);
-      });
+  const loadManifest = useCallback(async (refreshLyrics = false) => {
+    const response = await fetch('/music/manifest.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('not found');
+
+    const manifest = await response.json() as Manifest;
+    const previousVersion = manifestVersionRef.current;
+
+    if (previousVersion && manifest.generated === previousVersion) return;
+    manifestVersionRef.current = manifest.generated;
+
+    const previousTracks = tracksRef.current;
+    const currentId = previousTracks[currentIndexRef.current]?.id;
+    const durationById = new Map(previousTracks.map(track => [track.id, track.duration]));
+    const nextTracks = manifest.tracks.map(track => ({
+      ...track,
+      duration: durationById.get(track.id) || track.duration,
+    }));
+    const nextCurrentIndex = currentId
+      ? nextTracks.findIndex(track => track.id === currentId)
+      : -1;
+
+    setCurrentIndex(nextCurrentIndex >= 0 ? nextCurrentIndex : Math.min(currentIndexRef.current, Math.max(0, nextTracks.length - 1)));
+    setTracks(nextTracks);
+
+    setLibraryEmpty(manifest.tracks.length === 0);
+    setLibraryReady(true);
+    if (refreshLyrics) setLyricsRevision(revision => revision + 1);
   }, []);
+
+  // ── Fetch manifest on mount and watch it during local development ─
+  useEffect(() => {
+    loadManifest().catch(() => {
+      setLibraryReady(true);
+      setLibraryEmpty(true);
+    });
+
+    if (!import.meta.env.DEV) return;
+
+    const timer = window.setInterval(() => {
+      loadManifest(true).catch(() => {});
+    }, 700);
+
+    return () => window.clearInterval(timer);
+  }, [loadManifest]);
 
   // ── Load track into <audio> when currentTrack changes ────────────
   useEffect(() => {
@@ -127,10 +184,25 @@ export function useAudioPlayer(): AudioPlayerState {
     };
     const handleEnded = () => {
       const idx = currentIndexRef.current;
+      const mode = playbackModeRef.current;
+
+      if (mode === 'single-loop') {
+        // Re-play the same track from the beginning
+        audio.currentTime = 0;
+        setCurrentTime(0);
+        audio.play().catch(() => setIsPlaying(false));
+        return;
+      }
+
       if (idx < tracksRef.current.length - 1) {
         shouldAutoPlayRef.current = true;
         setCurrentIndex(idx + 1);
+      } else if (mode === 'list-loop') {
+        // Wrap back to the first track
+        shouldAutoPlayRef.current = true;
+        setCurrentIndex(0);
       } else {
+        // Sequential: stop at the end
         setIsPlaying(false);
         setIsPlaybackPending(false);
         setCurrentTime(0);
@@ -155,6 +227,99 @@ export function useAudioPlayer(): AudioPlayerState {
     };
   }, []);
 
+  // ── Volume sync to audio element ─────────────────────────────────
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.volume = volume;
+    audio.muted = isMuted;
+  }, [volume, isMuted]);
+
+  // ── Media Session API: system-level now-playing widget ───────────
+  useEffect(() => {
+    if (!('mediaSession' in navigator)) return;
+
+    if (!currentTrack) {
+      navigator.mediaSession.metadata = null;
+      return;
+    }
+
+    const artwork: MediaImage[] = [];
+    if (currentTrack.coverUrl) {
+      artwork.push({
+        src: new URL(currentTrack.coverUrl, window.location.href).href,
+        sizes: '512x512',
+        type: 'image/jpeg',
+      });
+    }
+
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: currentTrack.title,
+      artist: currentTrack.artist,
+      album: currentTrack.album ?? '',
+      artwork,
+    });
+  }, [currentTrack]);
+
+  // Sync playback state
+  useEffect(() => {
+    if (!('mediaSession' in navigator)) return;
+    navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
+  }, [isPlaying]);
+
+  // Media Session action handlers (stable refs to avoid re-registration)
+  useEffect(() => {
+    if (!('mediaSession' in navigator)) return;
+
+    const handlers: [MediaSessionAction, () => void][] = [
+      ['play', () => {
+        const audio = audioRef.current;
+        if (audio) { audio.play().catch(() => {}); }
+      }],
+      ['pause', () => {
+        const audio = audioRef.current;
+        if (audio) audio.pause();
+      }],
+      ['previoustrack', () => {
+        const audio = audioRef.current;
+        if (audio && audio.currentTime > 3) {
+          audio.currentTime = 0;
+        } else if (currentIndexRef.current > 0) {
+          shouldAutoPlayRef.current = true;
+          setCurrentIndex(i => i - 1);
+        } else if (playbackModeRef.current !== 'sequential' && tracksRef.current.length > 0) {
+          shouldAutoPlayRef.current = true;
+          setCurrentIndex(tracksRef.current.length - 1);
+        }
+      }],
+      ['nexttrack', () => {
+        const mode = playbackModeRef.current;
+        if (currentIndexRef.current < tracksRef.current.length - 1) {
+          shouldAutoPlayRef.current = true;
+          setCurrentIndex(i => i + 1);
+        } else if (mode === 'list-loop' && tracksRef.current.length > 0) {
+          shouldAutoPlayRef.current = true;
+          setCurrentIndex(0);
+        }
+      }],
+      ['seekto', (details?: MediaSessionActionDetails) => {
+        const audio = audioRef.current;
+        if (!audio || details?.seekTime == null) return;
+        audio.currentTime = details.seekTime;
+      }],
+    ];
+
+    for (const [action, handler] of handlers) {
+      try { navigator.mediaSession.setActionHandler(action, handler); } catch {}
+    }
+
+    return () => {
+      for (const [action] of handlers) {
+        try { navigator.mediaSession.setActionHandler(action, null); } catch {}
+      }
+    };
+  }, []);
+
   // ── Controls ──────────────────────────────────────────────────────
   const togglePlay = useCallback(() => {
     const audio = audioRef.current;
@@ -168,6 +333,17 @@ export function useAudioPlayer(): AudioPlayerState {
   }, [currentTrack]);
 
   const playTrackAt = useCallback((index: number) => {
+    const audio = audioRef.current;
+
+    if (index === currentIndexRef.current) {
+      setPlaybackError(null);
+      if (audio?.paused) {
+        setIsPlaybackPending(true);
+        audio.play().catch(() => setIsPlaybackPending(false));
+      }
+      return;
+    }
+
     shouldAutoPlayRef.current = true;
     setCurrentIndex(index);
     setPlaybackError(null);
@@ -182,13 +358,20 @@ export function useAudioPlayer(): AudioPlayerState {
     if (currentIndexRef.current > 0) {
       shouldAutoPlayRef.current = true;
       setCurrentIndex(i => i - 1);
+    } else if (playbackModeRef.current !== 'sequential' && tracksRef.current.length > 0) {
+      shouldAutoPlayRef.current = true;
+      setCurrentIndex(tracksRef.current.length - 1);
     }
   }, []);
 
   const playNext = useCallback(() => {
+    const mode = playbackModeRef.current;
     if (currentIndexRef.current < tracksRef.current.length - 1) {
       shouldAutoPlayRef.current = true;
       setCurrentIndex(i => i + 1);
+    } else if (mode === 'list-loop' && tracksRef.current.length > 0) {
+      shouldAutoPlayRef.current = true;
+      setCurrentIndex(0);
     }
   }, []);
 
@@ -205,6 +388,26 @@ export function useAudioPlayer(): AudioPlayerState {
     const next = Math.max(0, Math.min(audio.duration || 0, audio.currentTime + delta));
     audio.currentTime = next;
     setCurrentTime(next);
+  }, []);
+
+  const cyclePlaybackMode = useCallback(() => {
+    setPlaybackMode(mode => nextPlaybackMode(mode));
+  }, []);
+
+  const setVolume = useCallback((v: number) => {
+    const clamped = Math.max(0, Math.min(1, v));
+    setVolumeState(clamped);
+    setIsMuted(false);
+    localStorage.setItem('llradio-volume', String(clamped));
+    localStorage.setItem('llradio-muted', 'false');
+  }, []);
+
+  const toggleMute = useCallback(() => {
+    setIsMuted(muted => {
+      const next = !muted;
+      localStorage.setItem('llradio-muted', String(next));
+      return next;
+    });
   }, []);
 
   const removeTrack = useCallback((index: number) => {
@@ -241,6 +444,8 @@ export function useAudioPlayer(): AudioPlayerState {
     currentTime,
     libraryReady,
     libraryEmpty,
+    lyricsRevision,
+    playbackMode,
     togglePlay,
     playTrackAt,
     playPrevious,
@@ -248,5 +453,10 @@ export function useAudioPlayer(): AudioPlayerState {
     seekTo,
     seekBy: (delta: number) => seekByFn(delta || SEEK_STEP_SECONDS),
     removeTrack,
+    cyclePlaybackMode,
+    volume,
+    isMuted,
+    setVolume,
+    toggleMute,
   };
 }

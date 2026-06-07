@@ -9,7 +9,8 @@ export type ContextMenuItem =
       checked?: boolean;
       disabled?: boolean;
     }
-  | { divider: true };
+  | { divider: true }
+  | { custom: ReactNode };
 
 type ContextMenuProps = {
   x: number;
@@ -46,13 +47,9 @@ export function ContextMenu({ x, y, items, onClose }: ContextMenuProps) {
       if (event.key === 'Escape') onClose();
     };
     const handleScroll = (event: Event) => {
-      // Only dismiss on viewport-level scroll (document target).
-      // Ignore scrolls inside nested containers (e.g. lyrics auto-scroll)
-      // which don't affect the fixed-position menu.
       if (event.target === document) onClose();
     };
 
-    // Defer mousedown listener to avoid closing from the triggering right-click
     const timer = setTimeout(() => {
       document.addEventListener('mousedown', handleDown);
     }, 0);
@@ -77,6 +74,9 @@ export function ContextMenu({ x, y, items, onClose }: ContextMenuProps) {
       {items.map((item, index) => {
         if ('divider' in item) {
           return <div key={index} className="context-menu__divider" role="separator" />;
+        }
+        if ('custom' in item) {
+          return <div key={index} className="context-menu__custom">{item.custom}</div>;
         }
         return (
           <button

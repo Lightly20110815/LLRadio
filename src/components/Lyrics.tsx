@@ -5,26 +5,33 @@ type LyricsProps = {
   lrcUrl: string | null | undefined;
   currentTime: number;
   onSeek?: (time: number) => void;
+  revision?: number;
 };
 
-export function Lyrics({ lrcUrl, currentTime, onSeek }: LyricsProps) {
+export function Lyrics({ lrcUrl, currentTime, onSeek, revision = 0 }: LyricsProps) {
   const [lines, setLines] = useState<LrcLine[]>([]);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const activeRef = useRef<HTMLButtonElement>(null);
   const prevIndexRef = useRef(-1);
+  const prevLrcUrlRef = useRef<string | undefined>(undefined);
 
   // ── Fetch and parse LRC ──────────────────────────────────────
   useEffect(() => {
+    if (lrcUrl !== prevLrcUrlRef.current) {
+      prevIndexRef.current = -1;
+    }
+    prevLrcUrlRef.current = lrcUrl ?? undefined;
+
     setLines([]);
     setError(false);
-    prevIndexRef.current = -1;
 
     if (!lrcUrl) return;
 
     setLoading(true);
-    fetch(lrcUrl)
+    const separator = lrcUrl.includes('?') ? '&' : '?';
+    fetch(`${lrcUrl}${separator}lyricsRevision=${revision}`, { cache: 'no-store' })
       .then(res => {
         if (!res.ok) throw new Error('not found');
         return res.text();
@@ -38,7 +45,7 @@ export function Lyrics({ lrcUrl, currentTime, onSeek }: LyricsProps) {
         setError(true);
         setLoading(false);
       });
-  }, [lrcUrl]);
+  }, [lrcUrl, revision]);
 
   // ── Find current line ────────────────────────────────────────
   const currentIndex = findCurrentLine(lines, currentTime);
@@ -51,12 +58,10 @@ export function Lyrics({ lrcUrl, currentTime, onSeek }: LyricsProps) {
     if (activeRef.current && containerRef.current) {
       const container = containerRef.current;
       const el = activeRef.current;
-      const containerRect = container.getBoundingClientRect();
-      const elRect = el.getBoundingClientRect();
 
       // Center the active line in the container
       const targetScroll =
-        el.offsetTop - container.offsetTop - containerRect.height / 2 + elRect.height / 2;
+        el.offsetTop - container.clientHeight / 2 + el.offsetHeight / 2;
 
       container.scrollTo({
         top: Math.max(0, targetScroll),

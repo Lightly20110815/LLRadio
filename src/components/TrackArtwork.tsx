@@ -18,7 +18,14 @@ export function TrackArtwork({ seed = '', title = 'LLRadio', coverUrl }: TrackAr
   if (coverUrl) {
     return (
       <div className="artwork" aria-label={`${title} artwork`}>
-        <img className="artwork__image" src={coverUrl} alt={`${title} cover`} />
+        <img
+          className="artwork__image"
+          src={coverUrl}
+          alt={`${title} cover`}
+          decoding="async"
+          draggable={false}
+          onDragStart={(event) => event.preventDefault()}
+        />
       </div>
     );
   }

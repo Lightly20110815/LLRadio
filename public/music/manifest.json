@@ -1,13 +1,413 @@
 {
   "tracks": [
     {
+      "id": "w5fjga_jgpPjgafjgYPimaHjgY3jgoPjgaPjgbHjg7zDly_Dl-OBr-OCk-OBp-OBg-KZoeOBjeOCg-OBo-OBseODvMOXLm1wMw",
+      "url": "/music/%C3%97%E3%81%AF%E3%82%93%E3%81%A7%E3%81%83%E2%99%A1%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B1%E3%83%BC%C3%97/%C3%97%E3%81%AF%E3%82%93%E3%81%A7%E3%81%83%E2%99%A1%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B1%E3%83%BC%C3%97.mp3",
+      "title": "×はんでぃ♡きゃっぱー×",
+      "artist": "ぺぽよ",
+      "album": "×はんでぃ♡きゃっぱー× - Single",
+      "duration": 200.904,
+      "coverUrl": "/music/%C3%97%E3%81%AF%E3%82%93%E3%81%A7%E3%81%83%E2%99%A1%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B1%E3%83%BC%C3%97/%C3%97%E3%81%AF%E3%82%93%E3%81%A7%E3%81%83%E2%99%A1%E3%81%8D%E3%82%83%E3%81%A3%E3%81%B1%E3%83%BC%C3%97_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0JrRgNCw0YHQuNCy0LAv0JrRgNCw0YHQuNCy0LAubXAz",
+      "url": "/music/%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0/%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0.mp3",
+      "title": "Красива",
+      "artist": "Перемотка",
+      "album": "Начало прекрасной дружбы",
+      "duration": 193.656,
+      "coverUrl": "/music/%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0/%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0J3QtdCx0L4v0J3QtdCx0L4ubXAz",
+      "url": "/music/%D0%9D%D0%B5%D0%B1%D0%BE/%D0%9D%D0%B5%D0%B1%D0%BE.mp3",
+      "title": "Небо",
+      "artist": "SadSvit",
+      "album": "Небо - Single",
+      "duration": 219.888,
+      "coverUrl": "/music/%D0%9D%D0%B5%D0%B1%D0%BE/%D0%9D%D0%B5%D0%B1%D0%BE_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0LPQsNGA0LDQti_Qs9Cw0YDQsNC2Lm1wMw",
+      "url": "/music/%D0%B3%D0%B0%D1%80%D0%B0%D0%B6/%D0%B3%D0%B0%D1%80%D0%B0%D0%B6.mp3",
+      "title": "гараж",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 158.016,
+      "coverUrl": "/music/%D0%B3%D0%B0%D1%80%D0%B0%D0%B6/%D0%B3%D0%B0%D1%80%D0%B0%D0%B6_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0LPQvtGA0L7QtC_Qs9C-0YDQvtC0Lm1wMw",
+      "url": "/music/%D0%B3%D0%BE%D1%80%D0%BE%D0%B4/%D0%B3%D0%BE%D1%80%D0%BE%D0%B4.mp3",
+      "title": "город",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 227.304,
+      "coverUrl": "/music/%D0%B3%D0%BE%D1%80%D0%BE%D0%B4/%D0%B3%D0%BE%D1%80%D0%BE%D0%B4_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0LTQtdCy0Y_RgtC40Y3RgtCw0LbQutCwL9C00LXQstGP0YLQuNGN0YLQsNC20LrQsC5tcDM",
+      "url": "/music/%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%B8%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0/%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%B8%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0.mp3",
+      "title": "девятиэтажка",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 166.584,
+      "coverUrl": "/music/%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%B8%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0/%D0%B4%D0%B5%D0%B2%D1%8F%D1%82%D0%B8%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0LvQtdGC0L3QuNC1INC00L3QuC_Qu9C10YLQvdC40LUg0LTQvdC4Lm1wMw",
+      "url": "/music/%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BD%D0%B8/%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BD%D0%B8.mp3",
+      "title": "летние дни",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 222.96,
+      "coverUrl": "/music/%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BD%D0%B8/%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%B5%20%D0%B4%D0%BD%D0%B8_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0LzQsNC90LPQviDQvdC10LrRgtCw0YAv0LzQsNC90LPQviDQvdC10LrRgtCw0YAubXAz",
+      "url": "/music/%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE%20%D0%BD%D0%B5%D0%BA%D1%82%D0%B0%D1%80/%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE%20%D0%BD%D0%B5%D0%BA%D1%82%D0%B0%D1%80.mp3",
+      "title": "манго нектар",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 190.704,
+      "coverUrl": "/music/%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE%20%D0%BD%D0%B5%D0%BA%D1%82%D0%B0%D1%80/%D0%BC%D0%B0%D0%BD%D0%B3%D0%BE%20%D0%BD%D0%B5%D0%BA%D1%82%D0%B0%D1%80_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0L3QsNGB0LvQsNC20LTQtdC90LjQtS_QvdCw0YHQu9Cw0LbQtNC10L3QuNC1Lm1wMw",
+      "url": "/music/%D0%BD%D0%B0%D1%81%D0%BB%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BD%D0%B0%D1%81%D0%BB%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5.mp3",
+      "title": "наслаждение",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 166.752,
+      "coverUrl": "/music/%D0%BD%D0%B0%D1%81%D0%BB%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5/%D0%BD%D0%B0%D1%81%D0%BB%D0%B0%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0L3QtSDRhdC-0YfRgyDQv9C-0LLRgtC-0YDRj9GC0Ywv0L3QtSDRhdC-0YfRgyDQv9C-0LLRgtC-0YDRj9GC0YwubXAz",
+      "url": "/music/%D0%BD%D0%B5%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D1%8F%D1%82%D1%8C/%D0%BD%D0%B5%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D1%8F%D1%82%D1%8C.mp3",
+      "title": "не хочу повторять",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 185.496,
+      "coverUrl": "/music/%D0%BD%D0%B5%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D1%8F%D1%82%D1%8C/%D0%BD%D0%B5%20%D1%85%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B2%D1%82%D0%BE%D1%80%D1%8F%D1%82%D1%8C_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "0L_QvtGF0L7RgNC-0L3Riy_Qv9C-0YXQvtGA0L7QvdGLLm1wMw",
+      "url": "/music/%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8B/%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8B.mp3",
+      "title": "похороны",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 141.48,
+      "coverUrl": "/music/%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8B/%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8B_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44CMwrEw44CNL-OAjMKxMOOAjS5tcDM",
+      "url": "/music/%E3%80%8C%C2%B10%E3%80%8D/%E3%80%8C%C2%B10%E3%80%8D.mp3",
+      "title": "「±0」",
+      "artist": "ぺぽよ",
+      "album": "「±0」 - Single",
+      "duration": 265.968,
+      "coverUrl": "/music/%E3%80%8C%C2%B10%E3%80%8D/%E3%80%8C%C2%B10%E3%80%8D_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44COwrEw44CPL-OAjsKxMOOAjy5tcDM",
+      "url": "/music/%E3%80%8E%C2%B10%E3%80%8F/%E3%80%8E%C2%B10%E3%80%8F.mp3",
+      "title": "『±0』",
+      "artist": "ぺぽよ",
+      "album": "『±0』 - Single",
+      "duration": 265.944,
+      "coverUrl": "/music/%E3%80%8E%C2%B10%E3%80%8F/%E3%80%8E%C2%B10%E3%80%8F_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44Gn44KT44Gn44KT5b-D6Zu75ZuzL-OBp-OCk-OBp-OCk-W_g-mbu-Wbsy5tcDM",
+      "url": "/music/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E5%BF%83%E9%9B%BB%E5%9B%B3/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E5%BF%83%E9%9B%BB%E5%9B%B3.mp3",
+      "title": "でんでん心電図",
+      "artist": "ぺぽよ",
+      "album": "でんでん心電図 - Single",
+      "duration": 264.816,
+      "coverUrl": "/music/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E5%BF%83%E9%9B%BB%E5%9B%B3/%E3%81%A7%E3%82%93%E3%81%A7%E3%82%93%E5%BF%83%E9%9B%BB%E5%9B%B3_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44KJ44GP44KJ44GP5a6J5qW95q27L-OCieOBj-OCieOBj-Wuiealveatuy5tcDM",
+      "url": "/music/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E5%AE%89%E6%A5%BD%E6%AD%BB/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E5%AE%89%E6%A5%BD%E6%AD%BB.mp3",
+      "title": "らくらく安楽死",
+      "artist": "ぺぽよ",
+      "album": "らくらく安楽死 - Single",
+      "duration": 250.32,
+      "coverUrl": "/music/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E5%AE%89%E6%A5%BD%E6%AD%BB/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E5%AE%89%E6%A5%BD%E6%AD%BB_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44Ki44Kk44OH44Oz6LKe6LKe44Oh44Or44OI44OA44Km44OzIChmZWF0LiBQ5Li45qeY44CCKS_jgqLjgqTjg4fjg7Posp7osp7jg6Hjg6vjg4jjg4Djgqbjg7MgKGZlYXQuIFDkuLjmp5jjgIIpLm1wMw",
+      "url": "/music/%E3%82%A2%E3%82%A4%E3%83%87%E3%83%B3%E8%B2%9E%E8%B2%9E%E3%83%A1%E3%83%AB%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20(feat.%20P%E4%B8%B8%E6%A7%98%E3%80%82)/%E3%82%A2%E3%82%A4%E3%83%87%E3%83%B3%E8%B2%9E%E8%B2%9E%E3%83%A1%E3%83%AB%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20(feat.%20P%E4%B8%B8%E6%A7%98%E3%80%82).mp3",
+      "title": "アイデン貞貞メルトダウン (feat. P丸様。)",
+      "artist": "えなこ feat. P丸様。",
+      "album": "アイデン貞貞メルトダウン (feat. P丸様。) - EP",
+      "duration": 243.912,
+      "coverUrl": "/music/%E3%82%A2%E3%82%A4%E3%83%87%E3%83%B3%E8%B2%9E%E8%B2%9E%E3%83%A1%E3%83%AB%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20(feat.%20P%E4%B8%B8%E6%A7%98%E3%80%82)/%E3%82%A2%E3%82%A4%E3%83%87%E3%83%B3%E8%B2%9E%E8%B2%9E%E3%83%A1%E3%83%AB%E3%83%88%E3%83%80%E3%82%A6%E3%83%B3%20(feat.%20P%E4%B8%B8%E6%A7%98%E3%80%82)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44Kw44OD44OQ44Kk5a6j6KiAL-OCsOODg-ODkOOCpOWuo-iogC5tcDM",
+      "url": "/music/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E5%AE%A3%E8%A8%80/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E5%AE%A3%E8%A8%80.mp3",
+      "title": "グッバイ宣言",
+      "artist": "Chinozo",
+      "album": "グッバイ宣言 - Single",
+      "duration": 172.512,
+      "coverUrl": "/music/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E5%AE%A3%E8%A8%80/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E5%AE%A3%E8%A8%80_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44OA44O844Oq44OzL-ODgOODvOODquODsy5tcDM",
+      "url": "/music/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3.mp3",
+      "title": "ダーリン",
+      "artist": "Maretu",
+      "album": "ダーリン - Single",
+      "duration": 223.824,
+      "coverUrl": "/music/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44OR44OO44OX44OG44Kj44Kz44OzL-ODkeODjuODl-ODhuOCo-OCs-ODsy5tcDM",
+      "url": "/music/%E3%83%91%E3%83%8E%E3%83%97%E3%83%86%E3%82%A3%E3%82%B3%E3%83%B3/%E3%83%91%E3%83%8E%E3%83%97%E3%83%86%E3%82%A3%E3%82%B3%E3%83%B3.mp3",
+      "title": "パノプティコン",
+      "artist": "r-906",
+      "album": "パノプティコン - Single",
+      "duration": 254.736,
+      "coverUrl": "/music/%E3%83%91%E3%83%8E%E3%83%97%E3%83%86%E3%82%A3%E3%82%B3%E3%83%B3/%E3%83%91%E3%83%8E%E3%83%97%E3%83%86%E3%82%A3%E3%82%B3%E3%83%B3_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44OR44Oz44GT44GS44GT44GS44Gr44Gq44Gj44Gh44KD44Gj44GfL-ODkeODs-OBk-OBkuOBk-OBkuOBq-OBquOBo-OBoeOCg-OBo-OBny5tcDM",
+      "url": "/music/%E3%83%91%E3%83%B3%E3%81%93%E3%81%92%E3%81%93%E3%81%92%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A3%E3%81%9F/%E3%83%91%E3%83%B3%E3%81%93%E3%81%92%E3%81%93%E3%81%92%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A3%E3%81%9F.mp3",
+      "title": "パンこげこげになっちゃった",
+      "artist": "未知艺术家",
+      "duration": 44.4,
+      "coverUrl": "/music/%E3%83%91%E3%83%B3%E3%81%93%E3%81%92%E3%81%93%E3%81%92%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A3%E3%81%9F/%E3%83%91%E3%83%B3%E3%81%93%E3%81%92%E3%81%93%E3%81%92%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A1%E3%82%83%E3%81%A3%E3%81%9F_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "44Oh44Oi44Oq44O8L-ODoeODouODquODvC5tcDM",
+      "url": "/music/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC.mp3",
+      "title": "メモリー",
+      "artist": "kyiku",
+      "album": "メモリー - Single",
+      "duration": 218.784,
+      "coverUrl": "/music/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC/%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BC_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5L2GL-S9hi5tcDM",
+      "url": "/music/%E4%BD%86/%E4%BD%86.mp3",
+      "title": "但",
+      "artist": "草东没有派对",
+      "album": "瓦合",
+      "duration": 142.296,
+      "coverUrl": "/music/%E4%BD%86/%E4%BD%86_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5YeE576O5ZywL-WHhOe-juWcsC5tcDM",
+      "url": "/music/%E5%87%84%E7%BE%8E%E5%9C%B0/%E5%87%84%E7%BE%8E%E5%9C%B0.mp3",
+      "title": "凄美地",
+      "artist": "郭顶",
+      "album": "飞行器的执行周期",
+      "duration": 250.704,
+      "coverUrl": "/music/%E5%87%84%E7%BE%8E%E5%9C%B0/%E5%87%84%E7%BE%8E%E5%9C%B0_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5aSn55-z56KO6IO45Y-jL-Wkp-efs-eijuiDuOWPoy5tcDM",
+      "url": "/music/%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3/%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3.mp3",
+      "title": "大石碎胸口",
+      "artist": "万能青年旅店",
+      "album": "万能青年旅店",
+      "duration": 423.576,
+      "coverUrl": "/music/%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3/%E5%A4%A7%E7%9F%B3%E7%A2%8E%E8%83%B8%E5%8F%A3_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5aSx5oWL55Sf5oWL5a6f6aiT5L2TL-WkseaFi-eUn-aFi-Wun-mok-S9ky5tcDM",
+      "url": "/music/%E5%A4%B1%E6%85%8B%E7%94%9F%E6%85%8B%E5%AE%9F%E9%A8%93%E4%BD%93/%E5%A4%B1%E6%85%8B%E7%94%9F%E6%85%8B%E5%AE%9F%E9%A8%93%E4%BD%93.mp3",
+      "title": "失態生態実験体",
+      "artist": "ぺぽよ",
+      "album": "失態生態実験体 - Single",
+      "duration": 200.064,
+      "coverUrl": "/music/%E5%A4%B1%E6%85%8B%E7%94%9F%E6%85%8B%E5%AE%9F%E9%A8%93%E4%BD%93/%E5%A4%B1%E6%85%8B%E7%94%9F%E6%85%8B%E5%AE%9F%E9%A8%93%E4%BD%93_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5aaC5bi4L-WmguW4uC5tcDM",
+      "url": "/music/%E5%A6%82%E5%B8%B8/%E5%A6%82%E5%B8%B8.mp3",
+      "title": "如常",
+      "artist": "草东没有派对",
+      "album": "如常 - Single",
+      "duration": 186.048,
+      "coverUrl": "/music/%E5%A6%82%E5%B8%B8/%E5%A6%82%E5%B8%B8_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5bmz5Yeh5LmL6LevL-W5s-WHoeS5i-i3ry5tcDM",
+      "url": "/music/%E5%B9%B3%E5%87%A1%E4%B9%8B%E8%B7%AF/%E5%B9%B3%E5%87%A1%E4%B9%8B%E8%B7%AF.mp3",
+      "title": "平凡之路",
+      "artist": "朴树",
+      "album": "猎户星座",
+      "duration": 301.032,
+      "coverUrl": "/music/%E5%B9%B3%E5%87%A1%E4%B9%8B%E8%B7%AF/%E5%B9%B3%E5%87%A1%E4%B9%8B%E8%B7%AF_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5byx5rC05LiJ5Y2DL-W8seawtOS4ieWNgy5tcDM",
+      "url": "/music/%E5%BC%B1%E6%B0%B4%E4%B8%89%E5%8D%83/%E5%BC%B1%E6%B0%B4%E4%B8%89%E5%8D%83.mp3",
+      "title": "弱水三千",
+      "artist": "石头 & 张晓棠",
+      "album": "念",
+      "duration": 263.328,
+      "coverUrl": "/music/%E5%BC%B1%E6%B0%B4%E4%B8%89%E5%8D%83/%E5%BC%B1%E6%B0%B4%E4%B8%89%E5%8D%83_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5oiR5ZKM5L2gL-aIkeWSjOS9oC5tcDM",
+      "url": "/music/%E6%88%91%E5%92%8C%E4%BD%A0/%E6%88%91%E5%92%8C%E4%BD%A0.mp3",
+      "title": "我和你",
+      "artist": "皮卡丘多多",
+      "album": "我和你 - Single",
+      "duration": 191.64,
+      "coverUrl": "/music/%E6%88%91%E5%92%8C%E4%BD%A0/%E6%88%91%E5%92%8C%E4%BD%A0_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5oiR5ZKM5L2gICjkvLTlpY_niYgpL-aIkeWSjOS9oCAo5Ly05aWP54mIKS5tcDM",
+      "url": "/music/%E6%88%91%E5%92%8C%E4%BD%A0%20(%E4%BC%B4%E5%A5%8F%E7%89%88)/%E6%88%91%E5%92%8C%E4%BD%A0%20(%E4%BC%B4%E5%A5%8F%E7%89%88).mp3",
+      "title": "我和你 (伴奏版)",
+      "artist": "皮卡丘多多",
+      "album": "我和你 - Single",
+      "duration": 191.64,
+      "coverUrl": "/music/%E6%88%91%E5%92%8C%E4%BD%A0%20(%E4%BC%B4%E5%A5%8F%E7%89%88)/%E6%88%91%E5%92%8C%E4%BD%A0%20(%E4%BC%B4%E5%A5%8F%E7%89%88)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5oiR6K6w5b6XL-aIkeiusOW-ly5tcDM",
+      "url": "/music/%E6%88%91%E8%AE%B0%E5%BE%97/%E6%88%91%E8%AE%B0%E5%BE%97.mp3",
+      "title": "我记得",
+      "artist": "赵雷",
+      "album": "署前街少年",
+      "duration": 329.928,
+      "coverUrl": "/music/%E6%88%91%E8%AE%B0%E5%BE%97/%E6%88%91%E8%AE%B0%E5%BE%97_cover.jpg",
+      "lrcUrl": null
+    },
+    {
       "id": "5ou85o6l6YGX5oa-L-aLvOaOpemBl-aGvi5tcDM",
       "url": "/music/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE.mp3",
       "title": "Montagem Pitty",
       "artist": "见过夏天 & Ciyo",
       "album": "Montagem Pitty",
+      "duration": 97.824,
       "coverUrl": "/music/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE_cover.jpg",
       "lrcUrl": "/music/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE/%E6%8B%BC%E6%8E%A5%E9%81%97%E6%86%BE.lrc"
+    },
+    {
+      "id": "5q-P5b2T5oiRL-avj-W9k-aIkS5tcDM",
+      "url": "/music/%E6%AF%8F%E5%BD%93%E6%88%91/%E6%AF%8F%E5%BD%93%E6%88%91.mp3",
+      "title": "每当我",
+      "artist": "刘诗人",
+      "album": "每当我 - Single",
+      "duration": 143.064,
+      "coverUrl": "/music/%E6%AF%8F%E5%BD%93%E6%88%91/%E6%AF%8F%E5%BD%93%E6%88%91_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5q-P5b2T5oiRICjkvLTlpY8pL-avj-W9k-aIkSAo5Ly05aWPKS5tcDM",
+      "url": "/music/%E6%AF%8F%E5%BD%93%E6%88%91%20(%E4%BC%B4%E5%A5%8F)/%E6%AF%8F%E5%BD%93%E6%88%91%20(%E4%BC%B4%E5%A5%8F).mp3",
+      "title": "每当我 (伴奏)",
+      "artist": "刘诗人",
+      "album": "每当我 - Single",
+      "duration": 143.064,
+      "coverUrl": "/music/%E6%AF%8F%E5%BD%93%E6%88%91%20(%E4%BC%B4%E5%A5%8F)/%E6%AF%8F%E5%BD%93%E6%88%91%20(%E4%BC%B4%E5%A5%8F)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "5ri45LqsICjlpYvmlpfov5vooYzmm7IpL-a4uOS6rCAo5aWL5paX6L-b6KGM5puyKS5tcDM",
+      "url": "/music/%E6%B8%B8%E4%BA%AC%20(%E5%A5%8B%E6%96%97%E8%BF%9B%E8%A1%8C%E6%9B%B2)/%E6%B8%B8%E4%BA%AC%20(%E5%A5%8B%E6%96%97%E8%BF%9B%E8%A1%8C%E6%9B%B2).mp3",
+      "title": "游京 (奋斗进行曲)",
+      "artist": "DJ筱轩",
+      "album": "游京 - Single",
+      "duration": 231.168,
+      "coverUrl": "/music/%E6%B8%B8%E4%BA%AC%20(%E5%A5%8B%E6%96%97%E8%BF%9B%E8%A1%8C%E6%9B%B2)/%E6%B8%B8%E4%BA%AC%20(%E5%A5%8B%E6%96%97%E8%BF%9B%E8%A1%8C%E6%9B%B2)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "54OC5rOlL-eDguazpS5tcDM",
+      "url": "/music/%E7%83%82%E6%B3%A5/%E7%83%82%E6%B3%A5.mp3",
+      "title": "烂泥",
+      "artist": "草东没有派对",
+      "album": "丑奴儿",
+      "duration": 149.544,
+      "coverUrl": "/music/%E7%83%82%E6%B3%A5/%E7%83%82%E6%B3%A5_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "55a-6aKo5b-N5q6644KP44KJ44Gr44KT44GY44KDL-eWvumiqOW_jeauuuOCj-OCieOBq-OCk-OBmOOCgy5tcDM",
+      "url": "/music/%E7%96%BE%E9%A2%A8%E5%BF%8D%E6%AE%BA%E3%82%8F%E3%82%89%E3%81%AB%E3%82%93%E3%81%98%E3%82%83/%E7%96%BE%E9%A2%A8%E5%BF%8D%E6%AE%BA%E3%82%8F%E3%82%89%E3%81%AB%E3%82%93%E3%81%98%E3%82%83.mp3",
+      "title": "疾風忍殺わらにんじゃ",
+      "artist": "ぺぽよ",
+      "album": "疾風忍殺わらにんじゃ - Single",
+      "duration": 111.432,
+      "coverUrl": "/music/%E7%96%BE%E9%A2%A8%E5%BF%8D%E6%AE%BA%E3%82%8F%E3%82%89%E3%81%AB%E3%82%93%E3%81%98%E3%82%83/%E7%96%BE%E9%A2%A8%E5%BF%8D%E6%AE%BA%E3%82%8F%E3%82%89%E3%81%AB%E3%82%93%E3%81%98%E3%82%83_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "57K-5Y2rL-eyvuWNqy5tcDM",
+      "url": "/music/%E7%B2%BE%E5%8D%AB/%E7%B2%BE%E5%8D%AB.mp3",
+      "title": "精卫",
+      "artist": "30年前,50年后",
+      "album": "丧失年轻,勿失年华",
+      "duration": 183.552,
+      "coverUrl": "/music/%E7%B2%BE%E5%8D%AB/%E7%B2%BE%E5%8D%AB_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "57ag5YWJL-e2oOWFiS5tcDM",
+      "url": "/music/%E7%B6%A0%E5%85%89/%E7%B6%A0%E5%85%89.mp3",
+      "title": "綠光",
+      "artist": "Yanzi Sun",
+      "album": "Your Song (2006 新歌+精選)",
+      "duration": 191.592,
+      "coverUrl": "/music/%E7%B6%A0%E5%85%89/%E7%B6%A0%E5%85%89_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "57y4L-e8uC5tcDM",
+      "url": "/music/%E7%BC%B8/%E7%BC%B8.mp3",
+      "title": "缸",
+      "artist": "草东没有派对",
+      "album": "瓦合",
+      "duration": 186.552,
+      "coverUrl": "/music/%E7%BC%B8/%E7%BC%B8_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "6Iqx5qGlL-iKseahpS5tcDM",
+      "url": "/music/%E8%8A%B1%E6%A1%A5/%E8%8A%B1%E6%A1%A5.mp3",
+      "title": "花桥",
+      "artist": "回春丹",
+      "album": "耳鬼出风",
+      "duration": 191.112,
+      "coverUrl": "/music/%E8%8A%B1%E6%A1%A5/%E8%8A%B1%E6%A1%A5_cover.jpg",
+      "lrcUrl": null
     },
     {
       "id": "6I6r5oSB5LmhL-iOq-aEgeS5oS5tcDM",
@@ -15,10 +415,1011 @@
       "title": "莫愁乡",
       "artist": "亚细亚旷世奇才",
       "album": "莫愁乡",
+      "duration": 136.872,
       "coverUrl": "/music/%E8%8E%AB%E6%84%81%E4%B9%A1/%E8%8E%AB%E6%84%81%E4%B9%A1_cover.jpg",
+      "lrcUrl": "/music/%E8%8E%AB%E6%84%81%E4%B9%A1/%E8%8E%AB%E6%84%81%E4%B9%A1.lrc"
+    },
+    {
+      "id": "6Zuo54ixL-mbqOeIsS5tcDM",
+      "url": "/music/%E9%9B%A8%E7%88%B1/%E9%9B%A8%E7%88%B1.mp3",
+      "title": "雨爱",
+      "artist": "杨丞琳",
+      "album": "雨爱",
+      "duration": 261.6,
+      "coverUrl": "/music/%E9%9B%A8%E7%88%B1/%E9%9B%A8%E7%88%B1_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "6Zuo6L-H5ZCO55qE6aOO5pmvL-mbqOi_h-WQjueahOmjjuaZry5tcDM",
+      "url": "/music/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF.mp3",
+      "title": "雨过后的风景",
+      "artist": "蔡诗芸",
+      "album": "黑色彩虹",
+      "duration": 243.192,
+      "coverUrl": "/music/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF/%E9%9B%A8%E8%BF%87%E5%90%8E%E7%9A%84%E9%A3%8E%E6%99%AF_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "6Z2i5Lya6I-cL-mdouS8muiPnC5tcDM",
+      "url": "/music/%E9%9D%A2%E4%BC%9A%E8%8F%9C/%E9%9D%A2%E4%BC%9A%E8%8F%9C.mp3",
+      "title": "面会菜",
+      "artist": "林生祥",
+      "album": "《大佛普拉斯》电影原声带",
+      "duration": 277.704,
+      "coverUrl": "/music/%E9%9D%A2%E4%BC%9A%E8%8F%9C/%E9%9D%A2%E4%BC%9A%E8%8F%9C_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "MjQ3LzI0Ny5tcDM",
+      "url": "/music/247/247.mp3",
+      "title": "24/7",
+      "artist": "Synth",
+      "album": "24/7 - Single",
+      "duration": 221.688,
+      "coverUrl": "/music/247/247_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "MjYvMjYubXAz",
+      "url": "/music/26/26.mp3",
+      "title": "26",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 191.904,
+      "coverUrl": "/music/26/26_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QSBCYXIgU29uZyAoVGlwc3kpL0EgQmFyIFNvbmcgKFRpcHN5KS5tcDM",
+      "url": "/music/A%20Bar%20Song%20(Tipsy)/A%20Bar%20Song%20(Tipsy).mp3",
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey",
+      "album": "Where I've Been, Isn't Where I'm Going",
+      "duration": 171.336,
+      "coverUrl": "/music/A%20Bar%20Song%20(Tipsy)/A%20Bar%20Song%20(Tipsy)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QSBMaXR0bGUgTG92ZS9BIExpdHRsZSBMb3ZlLm1wMw",
+      "url": "/music/A%20Little%20Love/A%20Little%20Love.mp3",
+      "title": "A Little Love",
+      "artist": "冯曦妤",
+      "album": "A Little Love",
+      "duration": 189.336,
+      "coverUrl": "/music/A%20Little%20Love/A%20Little%20Love_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QWlzaGl0ZWl0YW5vbmkvQWlzaGl0ZWl0YW5vbmkubXAz",
+      "url": "/music/Aishiteitanoni/Aishiteitanoni.mp3",
+      "title": "Aishiteitanoni",
+      "artist": "Maretu",
+      "album": "Aishiteitanoni - Single",
+      "duration": 219.12,
+      "coverUrl": "/music/Aishiteitanoni/Aishiteitanoni_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QWxsIEZhbGxzIERvd24vQWxsIEZhbGxzIERvd24ubXAz",
+      "url": "/music/All%20Falls%20Down/All%20Falls%20Down.mp3",
+      "title": "All Falls Down",
+      "artist": "Alan Walker, Noah Cyrus & Digital Farm Animals",
+      "album": "All Falls Down - Single",
+      "duration": 199.152,
+      "coverUrl": "/music/All%20Falls%20Down/All%20Falls%20Down_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QW1lZGFtYSAoU2VsZiBDb3ZlcikvQW1lZGFtYSAoU2VsZiBDb3ZlcikubXAz",
+      "url": "/music/Amedama%20(Self%20Cover)/Amedama%20(Self%20Cover).mp3",
+      "title": "Amedama (Self Cover)",
+      "artist": "ぺぽよ",
+      "album": "Amedama (Self Cover) - Single",
+      "duration": 115.512,
+      "coverUrl": "/music/Amedama%20(Self%20Cover)/Amedama%20(Self%20Cover)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QW5pbWFscy9BbmltYWxzLm1wMw",
+      "url": "/music/Animals/Animals.mp3",
+      "title": "Animals",
+      "artist": "Maroon 5",
+      "album": "V (Deluxe)",
+      "duration": 231.12,
+      "coverUrl": "/music/Animals/Animals_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QW55d2hlcmUgSXMvQW55d2hlcmUgSXMubXAz",
+      "url": "/music/Anywhere%20Is/Anywhere%20Is.mp3",
+      "title": "Anywhere Is",
+      "artist": "Enya",
+      "album": "The Memory of Trees (Remastered Bonus Track Version)",
+      "duration": 239.544,
+      "coverUrl": "/music/Anywhere%20Is/Anywhere%20Is_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "QXMgSXQgV2FzL0FzIEl0IFdhcy5tcDM",
+      "url": "/music/As%20It%20Was/As%20It%20Was.mp3",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "album": "Harry's House",
+      "duration": 167.352,
+      "coverUrl": "/music/As%20It%20Was/As%20It%20Was_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Qmxlc3NpbmcgKGZlYXQuIEhhdHN1bmUgTWlrdSwg6Y-h6Z-z44Oq44OzLCDpj6Hpn7Pjg6zjg7MsIE1lZ3VyaW5lIEx1a2EsIEtBSVRPICYgTUVJS08pL0JsZXNzaW5nIChmZWF0LiBIYXRzdW5lIE1pa3UsIOmPoemfs-ODquODsywg6Y-h6Z-z44Os44OzLCBNZWd1cmluZSBMdWthLCBLQUlUTyAmIE1FSUtPKS5tcDM",
+      "url": "/music/Blessing%20(feat.%20Hatsune%20Miku%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3%2C%20Megurine%20Luka%2C%20KAITO%20%26%20MEIKO)/Blessing%20(feat.%20Hatsune%20Miku%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3%2C%20Megurine%20Luka%2C%20KAITO%20%26%20MEIKO).mp3",
+      "title": "Blessing (feat. Hatsune Miku, 鏡音リン, 鏡音レン, Megurine Luka, KAITO & MEIKO)",
+      "artist": "halyosy",
+      "album": "Hatsune Miku \"Magical Mirai\" 10th Anniversary OFFICIAL ALBUM",
+      "duration": 271.032,
+      "coverUrl": "/music/Blessing%20(feat.%20Hatsune%20Miku%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3%2C%20Megurine%20Luka%2C%20KAITO%20%26%20MEIKO)/Blessing%20(feat.%20Hatsune%20Miku%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AA%E3%83%B3%2C%20%E9%8F%A1%E9%9F%B3%E3%83%AC%E3%83%B3%2C%20Megurine%20Luka%2C%20KAITO%20%26%20MEIKO)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Y2FydG9vbiBwdW5rL2NhcnRvb24gcHVuay5tcDM",
+      "url": "/music/cartoon%20punk/cartoon%20punk.mp3",
+      "title": "cartoon punk",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 176.88,
+      "coverUrl": "/music/cartoon%20punk/cartoon%20punk_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Q2VyZW1vbnkvQ2VyZW1vbnkubXAz",
+      "url": "/music/Ceremony/Ceremony.mp3",
+      "title": "Ceremony",
+      "artist": "Day Wave",
+      "album": "Come Home Now / You Are Who You Are - Single",
+      "duration": 238.128,
+      "coverUrl": "/music/Ceremony/Ceremony_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RGFpRGFpRGFpRGFpRGFpa2lyYWkvRGFpRGFpRGFpRGFpRGFpa2lyYWkubXAz",
+      "url": "/music/DaiDaiDaiDaiDaikirai/DaiDaiDaiDaiDaikirai.mp3",
+      "title": "DaiDaiDaiDaiDaikirai",
+      "artist": "雨良",
+      "album": "DaiDaiDaiDaiDaikirai - Single",
+      "duration": 156.744,
+      "coverUrl": "/music/DaiDaiDaiDaiDaikirai/DaiDaiDaiDaiDaikirai_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "REFZQlJFQUsgRlJPTlRMSU5FL0RBWUJSRUFLIEZST05UTElORS5tcDM",
+      "url": "/music/DAYBREAK%20FRONTLINE/DAYBREAK%20FRONTLINE.mp3",
+      "title": "DAYBREAK FRONTLINE",
+      "artist": "Orangestar",
+      "album": "SEASIDE SOLILOQUIES",
+      "duration": 216.648,
+      "coverUrl": "/music/DAYBREAK%20FRONTLINE/DAYBREAK%20FRONTLINE_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RGVhci9EZWFyLm1wMw",
+      "url": "/music/Dear/Dear.mp3",
+      "title": "Dear",
+      "artist": "ぺぽよ",
+      "album": "Dear - Single",
+      "duration": 269.448,
+      "coverUrl": "/music/Dear/Dear_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RGVuZGVuc2hpbmRlbnp1L0RlbmRlbnNoaW5kZW56dS5tcDM",
+      "url": "/music/Dendenshindenzu/Dendenshindenzu.mp3",
+      "title": "Dendenshindenzu",
+      "artist": "ぺぽよ",
+      "album": "Denguri Gaeshi",
+      "duration": 6.281,
+      "coverUrl": "/music/Dendenshindenzu/Dendenshindenzu_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "ZGlub3NhdXJzL2Rpbm9zYXVycy5tcDM",
+      "url": "/music/dinosaurs/dinosaurs.mp3",
+      "title": "dinosaurs",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 206.568,
+      "coverUrl": "/music/dinosaurs/dinosaurs_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "ZGlzY291bnRzIGluIGxvY2FsIHN1cGVybWFya2V0L2Rpc2NvdW50cyBpbiBsb2NhbCBzdXBlcm1hcmtldC5tcDM",
+      "url": "/music/discounts%20in%20local%20supermarket/discounts%20in%20local%20supermarket.mp3",
+      "title": "discounts in local supermarket",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 137.856,
+      "coverUrl": "/music/discounts%20in%20local%20supermarket/discounts%20in%20local%20supermarket_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "ZHZkL2R2ZC5tcDM",
+      "url": "/music/dvd/dvd.mp3",
+      "title": "dvd",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 152.208,
+      "coverUrl": "/music/dvd/dvd_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RWNob3MgT2YgU2VyZW5pdHkgKE5vaXNlKS9FY2hvcyBPZiBTZXJlbml0eSAoTm9pc2UpLm1wMw",
+      "url": "/music/Echos%20Of%20Serenity%20(Noise)/Echos%20Of%20Serenity%20(Noise).mp3",
+      "title": "Echos Of Serenity (Noise)",
+      "artist": "ACHIOTE",
+      "album": "Echos Of Serenity",
+      "duration": 192.048,
+      "coverUrl": "/music/Echos%20Of%20Serenity%20(Noise)/Echos%20Of%20Serenity%20(Noise)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RUVZVUghIHggRkxVWFhXQVZFL0VFWVVIISB4IEZMVVhYV0FWRS5tcDM",
+      "url": "/music/EEYUH!%20x%20FLUXXWAVE/EEYUH!%20x%20FLUXXWAVE.mp3",
+      "title": "EEYUH! x FLUXXWAVE",
+      "artist": "KLXGNVG",
+      "album": "EEYUH! x FLUXXWAVE - Single",
+      "duration": 115.488,
+      "coverUrl": "/music/EEYUH!%20x%20FLUXXWAVE/EEYUH!%20x%20FLUXXWAVE_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RUVZVUghIHggRkxVWFhXQVZFIChTbG93KS9FRVlVSCEgeCBGTFVYWFdBVkUgKFNsb3cpLm1wMw",
+      "url": "/music/EEYUH!%20x%20FLUXXWAVE%20(Slow)/EEYUH!%20x%20FLUXXWAVE%20(Slow).mp3",
+      "title": "EEYUH! x FLUXXWAVE (Slow)",
+      "artist": "KLXGNVG",
+      "album": "EEYUH! x FLUXXWAVE - Single",
+      "duration": 129.648,
+      "coverUrl": "/music/EEYUH!%20x%20FLUXXWAVE%20(Slow)/EEYUH!%20x%20FLUXXWAVE%20(Slow)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RUVZVUghIHggRkxVWFhXQVZFIChTcGVkIFVwKS9FRVlVSCEgeCBGTFVYWFdBVkUgKFNwZWQgVXApLm1wMw",
+      "url": "/music/EEYUH!%20x%20FLUXXWAVE%20(Sped%20Up)/EEYUH!%20x%20FLUXXWAVE%20(Sped%20Up).mp3",
+      "title": "EEYUH! x FLUXXWAVE (Sped Up)",
+      "artist": "KLXGNVG",
+      "album": "EEYUH! x FLUXXWAVE - Single",
+      "duration": 102.912,
+      "coverUrl": "/music/EEYUH!%20x%20FLUXXWAVE%20(Sped%20Up)/EEYUH!%20x%20FLUXXWAVE%20(Sped%20Up)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "ZXZlbmluZy9ldmVuaW5nLm1wMw",
+      "url": "/music/evening/evening.mp3",
+      "title": "evening",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 257.664,
+      "coverUrl": "/music/evening/evening_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "ZXllIG1vdmVtZW50IHNsZWVwL2V5ZSBtb3ZlbWVudCBzbGVlcC5tcDM",
+      "url": "/music/eye%20movement%20sleep/eye%20movement%20sleep.mp3",
+      "title": "eye movement sleep",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 170.472,
+      "coverUrl": "/music/eye%20movement%20sleep/eye%20movement%20sleep_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RmFkZWQgTGlnaHQvRmFkZWQgTGlnaHQubXAz",
+      "url": "/music/Faded%20Light/Faded%20Light.mp3",
+      "title": "Faded Light",
+      "artist": "Pylot",
+      "album": "Solai",
+      "duration": 333.864,
+      "coverUrl": "/music/Faded%20Light/Faded%20Light_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RmVycmFyaS9GZXJyYXJpLm1wMw",
+      "url": "/music/Ferrari/Ferrari.mp3",
+      "title": "Ferrari",
+      "artist": "Bebe Rexha",
+      "album": "Expectations",
+      "duration": 212.592,
+      "coverUrl": "/music/Ferrari/Ferrari_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "RnV5dSBObyBIYW5hL0Z1eXUgTm8gSGFuYS5tcDM",
+      "url": "/music/Fuyu%20No%20Hana/Fuyu%20No%20Hana.mp3",
+      "title": "Fuyu No Hana",
+      "artist": "Hiroji Miyamoto",
+      "album": "Fuyu No Hana - Single",
+      "duration": 240.648,
+      "coverUrl": "/music/Fuyu%20No%20Hana/Fuyu%20No%20Hana_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "R2V0dGluZyBPbGRlci9HZXR0aW5nIE9sZGVyLm1wMw",
+      "url": "/music/Getting%20Older/Getting%20Older.mp3",
+      "title": "Getting Older",
+      "artist": "Billie Eilish",
+      "album": "Happier Than Ever",
+      "duration": 244.272,
+      "coverUrl": "/music/Getting%20Older/Getting%20Older_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Z2hvc3RzL2dob3N0cy5tcDM",
+      "url": "/music/ghosts/ghosts.mp3",
+      "title": "ghosts",
+      "artist": "yeule",
+      "album": "softscars",
+      "duration": 220.824,
+      "coverUrl": "/music/ghosts/ghosts_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Z29sZGVuIGhvdXIvZ29sZGVuIGhvdXIubXAz",
+      "url": "/music/golden%20hour/golden%20hour.mp3",
+      "title": "golden hour",
+      "artist": "JVKE",
+      "album": "golden hour - Single",
+      "duration": 209.304,
+      "coverUrl": "/music/golden%20hour/golden%20hour_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "R29vZCBUaW1lL0dvb2QgVGltZS5tcDM",
+      "url": "/music/Good%20Time/Good%20Time.mp3",
+      "title": "Good Time",
+      "artist": "Owl City & Carly Rae Jepsen",
+      "album": "The Midsummer Station",
+      "duration": 205.968,
+      "coverUrl": "/music/Good%20Time/Good%20Time_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "R29vZCBUaW1lIChBY291c3RpYykvR29vZCBUaW1lIChBY291c3RpYykubXAz",
+      "url": "/music/Good%20Time%20(Acoustic)/Good%20Time%20(Acoustic).mp3",
+      "title": "Good Time (Acoustic)",
+      "artist": "Owl City",
+      "album": "The Midsummer Station (Acoustic) - EP",
+      "duration": 215.664,
+      "coverUrl": "/music/Good%20Time%20(Acoustic)/Good%20Time%20(Acoustic)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Z3JlZWsgc2N1bHB0dXJlcy9ncmVlayBzY3VscHR1cmVzLm1wMw",
+      "url": "/music/greek%20sculptures/greek%20sculptures.mp3",
+      "title": "greek sculptures",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 243.024,
+      "coverUrl": "/music/greek%20sculptures/greek%20sculptures_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGFpIFlvcm9rb25kZS9IYWkgWW9yb2tvbmRlLm1wMw",
+      "url": "/music/Hai%20Yorokonde/Hai%20Yorokonde.mp3",
+      "title": "Hai Yorokonde",
+      "artist": "Kocchi No Kento",
+      "album": "Hai Yorokonde - Single",
+      "duration": 161.664,
+      "coverUrl": "/music/Hai%20Yorokonde/Hai%20Yorokonde_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGFpIFlvcm9rb25kZSAoRW5nbGlzaCBWZXIpL0hhaSBZb3Jva29uZGUgKEVuZ2xpc2ggVmVyKS5tcDM",
+      "url": "/music/Hai%20Yorokonde%20(English%20Ver)/Hai%20Yorokonde%20(English%20Ver).mp3",
+      "title": "Hai Yorokonde (English Ver)",
+      "artist": "Kocchi No Kento",
+      "album": "Hai Yorokonde (English Ver) - Single",
+      "duration": 161.664,
+      "coverUrl": "/music/Hai%20Yorokonde%20(English%20Ver)/Hai%20Yorokonde%20(English%20Ver)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGFwcGllciBUaGFuIEV2ZXIvSGFwcGllciBUaGFuIEV2ZXIubXAz",
+      "url": "/music/Happier%20Than%20Ever/Happier%20Than%20Ever.mp3",
+      "title": "Happier Than Ever",
+      "artist": "Billie Eilish",
+      "album": "Happier Than Ever",
+      "duration": 298.944,
+      "coverUrl": "/music/Happier%20Than%20Ever/Happier%20Than%20Ever_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGFybW9uaXplL0hhcm1vbml6ZS5tcDM",
+      "url": "/music/Harmonize/Harmonize.mp3",
+      "title": "Harmonize",
+      "artist": "manbo-p & Hatsune Miku",
+      "album": "Harmonize - Single",
+      "duration": 182.184,
+      "coverUrl": "/music/Harmonize/Harmonize_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGVhdmVuL0hlYXZlbi5tcDM",
+      "url": "/music/Heaven/Heaven.mp3",
+      "title": "Heaven",
+      "artist": "AILEE",
+      "album": "Heaven - Single",
+      "duration": 211.368,
+      "coverUrl": "/music/Heaven/Heaven_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SGVhdmVuIChJbnN0cnVtZW50YWwpL0hlYXZlbiAoSW5zdHJ1bWVudGFsKS5tcDM",
+      "url": "/music/Heaven%20(Instrumental)/Heaven%20(Instrumental).mp3",
+      "title": "Heaven (Instrumental)",
+      "artist": "AILEE",
+      "album": "Heaven - Single",
+      "duration": 209.04,
+      "coverUrl": "/music/Heaven%20(Instrumental)/Heaven%20(Instrumental)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SG93IExvbmcsIEhvdyBMb3cvSG93IExvbmcsIEhvdyBMb3cubXAz",
+      "url": "/music/How%20Long%2C%20How%20Low/How%20Long%2C%20How%20Low.mp3",
+      "title": "How Long, How Low?",
+      "artist": "Chance Peña & Hayd",
+      "album": "How Long, How Low? - Single",
+      "duration": 243.024,
+      "coverUrl": "/music/How%20Long%2C%20How%20Low/How%20Long%2C%20How%20Low_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "aSBoYXZlIG5vIGZyaWVuZHMvaSBoYXZlIG5vIGZyaWVuZHMubXAz",
+      "url": "/music/i%20have%20no%20friends/i%20have%20no%20friends.mp3",
+      "title": "i have no friends",
+      "artist": "s0rrow",
+      "album": "i have no friends - Single",
+      "duration": 99.192,
+      "coverUrl": "/music/i%20have%20no%20friends/i%20have%20no%20friends_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SWtpbm9rb3Jp4pePQm9rdXJhL0lraW5va29yaeKXj0Jva3VyYS5tcDM",
+      "url": "/music/Ikinokori%E2%97%8FBokura/Ikinokori%E2%97%8FBokura.mp3",
+      "title": "Ikinokori●Bokura",
+      "artist": "青叶市子",
+      "album": "0",
+      "duration": 406.152,
+      "coverUrl": "/music/Ikinokori%E2%97%8FBokura/Ikinokori%E2%97%8FBokura_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SW50ZXJuZXQgT3ZlcmRvc2UvSW50ZXJuZXQgT3ZlcmRvc2UubXAz",
+      "url": "/music/Internet%20Overdose/Internet%20Overdose.mp3",
+      "title": "Internet Overdose",
+      "artist": "NEEDY GIRL OVERDOSE, KOTOKO & Aiobahn +81",
+      "album": "Internet Overdose - Single",
+      "duration": 220.944,
+      "coverUrl": "/music/Internet%20Overdose/Internet%20Overdose_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "SW50ZXJuZXQgWWFtZXJvL0ludGVybmV0IFlhbWVyby5tcDM",
+      "url": "/music/Internet%20Yamero/Internet%20Yamero.mp3",
+      "title": "Internet Yamero",
+      "artist": "NEEDY GIRL OVERDOSE, KOTOKO & Aiobahn +81",
+      "album": "Internet Yamero - Single",
+      "duration": 241.872,
+      "coverUrl": "/music/Internet%20Yamero/Internet%20Yamero_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "amVzdXMgc3R1Y2sgaW4gYSBwdXJwbGUgcG9ja2V0L2plc3VzIHN0dWNrIGluIGEgcHVycGxlIHBvY2tldC5tcDM",
+      "url": "/music/jesus%20stuck%20in%20a%20purple%20pocket/jesus%20stuck%20in%20a%20purple%20pocket.mp3",
+      "title": "jesus stuck in a purple pocket",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 137.904,
+      "coverUrl": "/music/jesus%20stuck%20in%20a%20purple%20pocket/jesus%20stuck%20in%20a%20purple%20pocket_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "S2ltaSBXYSBEZWtpbmFpIEtvIChmZWF0LiBIYXRzdW5lIE1pa3UpL0tpbWkgV2EgRGVraW5haSBLbyAoZmVhdC4gSGF0c3VuZSBNaWt1KS5tcDM",
+      "url": "/music/Kimi%20Wa%20Dekinai%20Ko%20(feat.%20Hatsune%20Miku)/Kimi%20Wa%20Dekinai%20Ko%20(feat.%20Hatsune%20Miku).mp3",
+      "title": "Kimi Wa Dekinai Ko (feat. Hatsune Miku)",
+      "artist": "Kikuo",
+      "album": "Kikuo Miku 3 (feat. Hatsune Miku)",
+      "duration": 261.648,
+      "coverUrl": "/music/Kimi%20Wa%20Dekinai%20Ko%20(feat.%20Hatsune%20Miku)/Kimi%20Wa%20Dekinai%20Ko%20(feat.%20Hatsune%20Miku)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "S0lORy9LSU5HLm1wMw",
+      "url": "/music/KING/KING.mp3",
+      "title": "KING",
+      "artist": "Kanaria",
+      "album": "KING",
+      "duration": 135.528,
+      "coverUrl": "/music/KING/KING_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TCdoZXVyZSBEJ2hpdmVyL0wnaGV1cmUgRCdoaXZlci5tcDM",
+      "url": "/music/L'heure%20D'hiver/L'heure%20D'hiver.mp3",
+      "title": "L'heure D'hiver",
+      "artist": "Little Nemo",
+      "album": "Turquoise Fields",
+      "duration": 393.648,
+      "coverUrl": "/music/L'heure%20D'hiver/L'heure%20D'hiver_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TGVtb24vTGVtb24ubXAz",
+      "url": "/music/Lemon/Lemon.mp3",
+      "title": "Lemon",
+      "artist": "米津玄师",
+      "album": "STRAY SHEEP",
+      "duration": 255.864,
+      "coverUrl": "/music/Lemon/Lemon_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TGlhciBNYWNhcm9uIChmZWF0LiBLQVNBTkUgVEVUTykvTGlhciBNYWNhcm9uIChmZWF0LiBLQVNBTkUgVEVUTykubXAz",
+      "url": "/music/Liar%20Macaron%20(feat.%20KASANE%20TETO)/Liar%20Macaron%20(feat.%20KASANE%20TETO).mp3",
+      "title": "Liar Macaron (feat. KASANE TETO)",
+      "artist": "暴飲暴食P",
+      "album": "Liar Macaron (feat. KASANE TETO) - Single",
+      "duration": 169.032,
+      "coverUrl": "/music/Liar%20Macaron%20(feat.%20KASANE%20TETO)/Liar%20Macaron%20(feat.%20KASANE%20TETO)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TE9TRVIvTE9TRVIubXAz",
+      "url": "/music/LOSER/LOSER.mp3",
+      "title": "LOSER",
+      "artist": "米津玄师",
+      "album": "BOOTLEG",
+      "duration": 243.864,
+      "coverUrl": "/music/LOSER/LOSER_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TG9zdCBXaXRoaW4gVGhlIEVuZC9Mb3N0IFdpdGhpbiBUaGUgRW5kLm1wMw",
+      "url": "/music/Lost%20Within%20The%20End/Lost%20Within%20The%20End.mp3",
+      "title": "Lost Within The End",
+      "artist": "wenznv",
+      "album": "Lost Within The End - Single",
+      "duration": 220.344,
+      "coverUrl": "/music/Lost%20Within%20The%20End/Lost%20Within%20The%20End_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TG92ZSBNZSwgTG92ZSBNZSwgTG92ZSBNZSAoZmVhdC4gSGF0c3VuZSBNaWt1KS9Mb3ZlIE1lLCBMb3ZlIE1lLCBMb3ZlIE1lIChmZWF0LiBIYXRzdW5lIE1pa3UpLm1wMw",
+      "url": "/music/Love%20Me%2C%20Love%20Me%2C%20Love%20Me%20(feat.%20Hatsune%20Miku)/Love%20Me%2C%20Love%20Me%2C%20Love%20Me%20(feat.%20Hatsune%20Miku).mp3",
+      "title": "Love Me, Love Me, Love Me (feat. Hatsune Miku)",
+      "artist": "Kikuo",
+      "album": "Kikuo Miku 3 (feat. Hatsune Miku)",
+      "duration": 252.048,
+      "coverUrl": "/music/Love%20Me%2C%20Love%20Me%2C%20Love%20Me%20(feat.%20Hatsune%20Miku)/Love%20Me%2C%20Love%20Me%2C%20Love%20Me%20(feat.%20Hatsune%20Miku)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TG92ZSBTdG9yeS9Mb3ZlIFN0b3J5Lm1wMw",
+      "url": "/music/Love%20Story/Love%20Story.mp3",
+      "title": "Love Story",
+      "artist": "Taylor Swift",
+      "album": "Fearless (Platinum Edition)",
+      "duration": 235.32,
+      "coverUrl": "/music/Love%20Story/Love%20Story_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TWVzbWVyaXplci9NZXNtZXJpemVyLm1wMw",
+      "url": "/music/Mesmerizer/Mesmerizer.mp3",
+      "title": "Mesmerizer",
+      "artist": "サツキ, Hatsune Miku & 重音テト",
+      "album": "Mesmerizer - Single",
+      "duration": 157.008,
+      "coverUrl": "/music/Mesmerizer/Mesmerizer_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "TU9OVEFHRU0gUElUVFkvTU9OVEFHRU0gUElUVFkubXAz",
+      "url": "/music/MONTAGEM%20PITTY/MONTAGEM%20PITTY.mp3",
+      "title": "MONTAGEM PITTY",
+      "artist": "MONTAGEM PITTY",
+      "album": "有些人落笔便抵终点 有些答卷出生已写完",
+      "duration": 95.64,
+      "coverUrl": "/music/MONTAGEM%20PITTY/MONTAGEM%20PITTY_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "bmV0ZmxpeCBpbiB0aGUgbW9ybmluZy9uZXRmbGl4IGluIHRoZSBtb3JuaW5nLm1wMw",
+      "url": "/music/netflix%20in%20the%20morning/netflix%20in%20the%20morning.mp3",
+      "title": "netflix in the morning",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 100.584,
+      "coverUrl": "/music/netflix%20in%20the%20morning/netflix%20in%20the%20morning_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "bmV3IHllYXIgdGhlbWUgMi9uZXcgeWVhciB0aGVtZSAyLm1wMw",
+      "url": "/music/new%20year%20theme%202/new%20year%20theme%202.mp3",
+      "title": "new year theme 2",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 154.344,
+      "coverUrl": "/music/new%20year%20theme%202/new%20year%20theme%202_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "Tm9ybWFsIE5vIE1vcmUvTm9ybWFsIE5vIE1vcmUubXAz",
+      "url": "/music/Normal%20No%20More/Normal%20No%20More.mp3",
+      "title": "Normal No More",
+      "artist": "TYSM",
+      "album": "Normal No More - Single",
+      "duration": 199.608,
+      "coverUrl": null,
+      "lrcUrl": null
+    },
+    {
+      "id": "Tm9yb2lubyBOZXVyb3NlL05vcm9pbm8gTmV1cm9zZS5tcDM",
+      "url": "/music/Noroino%20Neurose/Noroino%20Neurose.mp3",
+      "title": "Noroino Neurose",
+      "artist": "ぺぽよ",
+      "album": "Noroino Neurose - Single",
+      "duration": 272.784,
+      "coverUrl": "/music/Noroino%20Neurose/Noroino%20Neurose_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "bm90IG9ubHkgZWFydGhsaW5ncyBkcmVhbSBvZiB3ZWVkL25vdCBvbmx5IGVhcnRobGluZ3MgZHJlYW0gb2Ygd2VlZC5tcDM",
+      "url": "/music/not%20only%20earthlings%20dream%20of%20weed/not%20only%20earthlings%20dream%20of%20weed.mp3",
+      "title": "not only earthlings dream of weed",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 187.488,
+      "coverUrl": "/music/not%20only%20earthlings%20dream%20of%20weed/not%20only%20earthlings%20dream%20of%20weed_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "b2J2aW91c2x5LCBpIGhhdmUgcm9vdGVkIHRoZSBlbnRpcmUgcmFpbmZvcmVzdCBiaW9zIHN5c3RlbS9vYnZpb3VzbHksIGkgaGF2ZSByb290ZWQgdGhlIGVudGlyZSByYWluZm9yZXN0IGJpb3Mgc3lzdGVtLm1wMw",
+      "url": "/music/obviously%2C%20i%20have%20rooted%20the%20entire%20rainforest%20bios%20system/obviously%2C%20i%20have%20rooted%20the%20entire%20rainforest%20bios%20system.mp3",
+      "title": "obviously, i have rooted the entire rainforest bios system",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 97.656,
+      "coverUrl": "/music/obviously%2C%20i%20have%20rooted%20the%20entire%20rainforest%20bios%20system/obviously%2C%20i%20have%20rooted%20the%20entire%20rainforest%20bios%20system_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "T3BoZWxpYS9PcGhlbGlhLm1wMw",
+      "url": "/music/Ophelia/Ophelia.mp3",
+      "title": "Ophelia",
+      "artist": "The Lumineers",
+      "album": "Cleopatra (Deluxe Edition)",
+      "duration": 160.128,
+      "coverUrl": "/music/Ophelia/Ophelia_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "UGF5cGhvbmUgKGZlYXQuIFdpeiBLaGFsaWZhKS9QYXlwaG9uZSAoZmVhdC4gV2l6IEtoYWxpZmEpLm1wMw",
+      "url": "/music/Payphone%20(feat.%20Wiz%20Khalifa)/Payphone%20(feat.%20Wiz%20Khalifa).mp3",
+      "title": "Payphone (feat. Wiz Khalifa)",
+      "artist": "Maroon 5",
+      "album": "Overexposed",
+      "duration": 231.432,
+      "coverUrl": "/music/Payphone%20(feat.%20Wiz%20Khalifa)/Payphone%20(feat.%20Wiz%20Khalifa)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "UHJvdWQgb2YgWW91L1Byb3VkIG9mIFlvdS5tcDM",
+      "url": "/music/Proud%20of%20You/Proud%20of%20You.mp3",
+      "title": "Proud of You",
+      "artist": "冯曦妤",
+      "album": "A Little Love",
+      "duration": 186.768,
+      "coverUrl": "/music/Proud%20of%20You/Proud%20of%20You_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "USAmQSAoZmVhdC4gS0FTQU5FIFRFVE8pL1EgJkEgKGZlYXQuIEtBU0FORSBURVRPKS5tcDM",
+      "url": "/music/Q%20%26A%20(feat.%20KASANE%20TETO)/Q%20%26A%20(feat.%20KASANE%20TETO).mp3",
+      "title": "Q &A (feat. KASANE TETO)",
+      "artist": "pinata",
+      "album": "Q &A (feat. KASANE TETO) - Single",
+      "duration": 237,
+      "coverUrl": "/music/Q%20%26A%20(feat.%20KASANE%20TETO)/Q%20%26A%20(feat.%20KASANE%20TETO)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "UXVlZW4vUXVlZW4ubXAz",
+      "url": "/music/Queen/Queen.mp3",
+      "title": "Queen",
+      "artist": "Kanaria",
+      "album": "Queen - Single",
+      "duration": 141.936,
+      "coverUrl": "/music/Queen/Queen_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "UmlzZSBvZiB0aGUgV29ybGQvUmlzZSBvZiB0aGUgV29ybGQubXAz",
+      "url": "/music/Rise%20of%20the%20World/Rise%20of%20the%20World.mp3",
+      "title": "Rise of the World",
+      "artist": "cosMo@Bousou-P",
+      "album": "Rise of the World - Single",
+      "duration": 141.048,
+      "coverUrl": "/music/Rise%20of%20the%20World/Rise%20of%20the%20World_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c2F0dXJuL3NhdHVybi5tcDM",
+      "url": "/music/saturn/saturn.mp3",
+      "title": "saturn",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 177.048,
+      "coverUrl": "/music/saturn/saturn_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c2hvZWdhemUgdHYvc2hvZWdhemUgdHYubXAz",
+      "url": "/music/shoegaze%20tv/shoegaze%20tv.mp3",
+      "title": "shoegaze tv",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 212.184,
+      "coverUrl": "/music/shoegaze%20tv/shoegaze%20tv_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "U2ltcHNvbldhdmUxOTk1L1NpbXBzb25XYXZlMTk5NS5tcDM",
+      "url": "/music/SimpsonWave1995/SimpsonWave1995.mp3",
+      "title": "SimpsonWave1995",
+      "artist": "FrankJavCee",
+      "album": "FrankJavCee Collection, Vol. 1 (Pt. II)",
+      "duration": 142.656,
+      "coverUrl": "/music/SimpsonWave1995/SimpsonWave1995_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c2t5cGUgY2FsbHMvc2t5cGUgY2FsbHMubXAz",
+      "url": "/music/skype%20calls/skype%20calls.mp3",
+      "title": "skype calls",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 195,
+      "coverUrl": "/music/skype%20calls/skype%20calls_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "U25vd2ZhbGwvU25vd2ZhbGwubXAz",
+      "url": "/music/Snowfall/Snowfall.mp3",
+      "title": "Snowfall",
+      "artist": "Øneheart & reidenshi",
+      "album": "Snowfall - Single",
+      "duration": 124.104,
+      "coverUrl": "/music/Snowfall/Snowfall_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "U28gRmFyIEF3YXkgKGZlYXQuIEphbWllIFNjb3R0ICYgUm9teSBEeWEpL1NvIEZhciBBd2F5IChmZWF0LiBKYW1pZSBTY290dCAmIFJvbXkgRHlhKS5tcDM",
+      "url": "/music/So%20Far%20Away%20(feat.%20Jamie%20Scott%20%26%20Romy%20Dya)/So%20Far%20Away%20(feat.%20Jamie%20Scott%20%26%20Romy%20Dya).mp3",
+      "title": "So Far Away (feat. Jamie Scott & Romy Dya)",
+      "artist": "Martin Garrix & David Guetta",
+      "album": "So Far Away (feat. Jamie Scott & Romy Dya) - Single",
+      "duration": 183.672,
+      "coverUrl": "/music/So%20Far%20Away%20(feat.%20Jamie%20Scott%20%26%20Romy%20Dya)/So%20Far%20Away%20(feat.%20Jamie%20Scott%20%26%20Romy%20Dya)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c29mdHNjYXJzL3NvZnRzY2Fycy5tcDM",
+      "url": "/music/softscars/softscars.mp3",
+      "title": "softscars",
+      "artist": "yeule",
+      "album": "softscars",
+      "duration": 206.136,
+      "coverUrl": "/music/softscars/softscars_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c292aWV0IGVuY291bnRlciBwcm9ibGVtL3NvdmlldCBlbmNvdW50ZXIgcHJvYmxlbS5tcDM",
+      "url": "/music/soviet%20encounter%20problem/soviet%20encounter%20problem.mp3",
+      "title": "soviet encounter problem",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 163.416,
+      "coverUrl": "/music/soviet%20encounter%20problem/soviet%20encounter%20problem_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "c3VtbWVyIHBsYXlsaXN0L3N1bW1lciBwbGF5bGlzdC5tcDM",
+      "url": "/music/summer%20playlist/summer%20playlist.mp3",
+      "title": "summer playlist",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 206.52,
+      "coverUrl": "/music/summer%20playlist/summer%20playlist_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VGFrZSBNZSBIYW5kL1Rha2UgTWUgSGFuZC5tcDM",
+      "url": "/music/Take%20Me%20Hand/Take%20Me%20Hand.mp3",
+      "title": "Take Me Hand",
+      "artist": "塞西尔 · 科贝尔",
+      "album": "Take Me Hand - Single",
+      "duration": 215.664,
+      "coverUrl": "/music/Take%20Me%20Hand/Take%20Me%20Hand_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VGVrIEl0L1RlayBJdC5tcDM",
+      "url": "/music/Tek%20It/Tek%20It.mp3",
+      "title": "Tek It",
+      "artist": "Cafuné",
+      "album": "Running",
+      "duration": 191.856,
+      "coverUrl": "/music/Tek%20It/Tek%20It_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VGVsZXBhdGh5L1RlbGVwYXRoeS5tcDM",
+      "url": "/music/Telepathy/Telepathy.mp3",
+      "title": "Telepathy",
+      "artist": "DECO*27",
+      "album": "Telepathy - Single",
+      "duration": 137.784,
+      "coverUrl": "/music/Telepathy/Telepathy_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "dGhlRE9HUyhJbnN0cnVtZW50YWwpL3RoZURPR1MoSW5zdHJ1bWVudGFsKS5tcDM",
+      "url": "/music/theDOGS(Instrumental)/theDOGS(Instrumental).mp3",
+      "title": "theDOGS(Instrumental)",
+      "artist": "澤野弘之",
+      "album": "劇場版「進撃の巨人」後編~自由の翼~エンディングテーマ theDOGS produced by 澤野弘之 - EP",
+      "duration": 275.952,
+      "coverUrl": "/music/theDOGS(Instrumental)/theDOGS(Instrumental)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "dGhlRE9HUy90aGVET0dTLm1wMw",
+      "url": "/music/theDOGS/theDOGS.mp3",
+      "title": "theDOGS",
+      "artist": "澤野弘之",
+      "album": "劇場版「進撃の巨人」後編~自由の翼~エンディングテーマ theDOGS produced by 澤野弘之 - EP",
+      "duration": 275.928,
+      "coverUrl": "/music/theDOGS/theDOGS_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VGhlV2VpZ2h0T2ZMaXZlcy9UaGVXZWlnaHRPZkxpdmVzLm1wMw",
+      "url": "/music/TheWeightOfLives/TheWeightOfLives.mp3",
+      "title": "TheWeightOfLives",
+      "artist": "澤野弘之",
+      "album": "劇場版「進撃の巨人」後編~自由の翼~エンディングテーマ theDOGS produced by 澤野弘之 - EP",
+      "duration": 440.712,
+      "coverUrl": "/music/TheWeightOfLives/TheWeightOfLives_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VHdvIERpZmZlcmVudCBXb3JsZHMvVHdvIERpZmZlcmVudCBXb3JsZHMubXAz",
+      "url": "/music/Two%20Different%20Worlds/Two%20Different%20Worlds.mp3",
+      "title": "Two Different Worlds",
+      "artist": "KoruSe & mzmff",
+      "album": "Two Different Worlds - Single",
+      "duration": 141.216,
+      "coverUrl": "/music/Two%20Different%20Worlds/Two%20Different%20Worlds_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "dW5oYXBweS91bmhhcHB5Lm1wMw",
+      "url": "/music/unhappy/unhappy.mp3",
+      "title": "unhappy",
+      "artist": "s0rrow",
+      "album": "unhappy - Single",
+      "duration": 98.184,
+      "coverUrl": "/music/unhappy/unhappy_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "dmFuaXNoL3ZhbmlzaC5tcDM",
+      "url": "/music/vanish/vanish.mp3",
+      "title": "vanish",
+      "artist": "Corn Wave",
+      "album": "old releases",
+      "duration": 126.384,
+      "coverUrl": "/music/vanish/vanish_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "dmVsdmV0L3ZlbHZldC5tcDM",
+      "url": "/music/velvet/velvet.mp3",
+      "title": "velvet",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 188.52,
+      "coverUrl": "/music/velvet/velvet_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "VmlvbGV0IFNub3cgKEZyb20gVmlvbGV0IEV2ZXJnYXJkZW4pIFtmZWF0LiBEYXJrQW5nZWxXSl0vVmlvbGV0IFNub3cgKEZyb20gVmlvbGV0IEV2ZXJnYXJkZW4pIFtmZWF0LiBEYXJrQW5nZWxXSl0ubXAz",
+      "url": "/music/Violet%20Snow%20(From%20Violet%20Evergarden)%20%5Bfeat.%20DarkAngelWJ%5D/Violet%20Snow%20(From%20Violet%20Evergarden)%20%5Bfeat.%20DarkAngelWJ%5D.mp3",
+      "title": "Violet Snow (From \"Violet Evergarden\") [feat. DarkAngelWJ]",
+      "artist": "Akano",
+      "album": "Violet Snow (From \"Violet Evergarden\") [feat. DarkAngelWJ] - Single",
+      "duration": 160.056,
+      "coverUrl": "/music/Violet%20Snow%20(From%20Violet%20Evergarden)%20%5Bfeat.%20DarkAngelWJ%5D/Violet%20Snow%20(From%20Violet%20Evergarden)%20%5Bfeat.%20DarkAngelWJ%5D_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "d2FrZSBhc2xlZXAvd2FrZSBhc2xlZXAubXAz",
+      "url": "/music/wake%20asleep/wake%20asleep.mp3",
+      "title": "wake asleep",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 188.352,
+      "coverUrl": "/music/wake%20asleep/wake%20asleep_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "V2FzdGVkIChOaWdodGNvcmUpL1dhc3RlZCAoTmlnaHRjb3JlKS5tcDM",
+      "url": "/music/Wasted%20(Nightcore)/Wasted%20(Nightcore).mp3",
+      "title": "Wasted (Nightcore)",
+      "artist": "Murkish & Huken",
+      "album": "Wasted (Instrumental) - Single",
+      "duration": 196.128,
+      "coverUrl": "/music/Wasted%20(Nightcore)/Wasted%20(Nightcore)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "V2UgQXJlIHRoZSBXb3JsZC9XZSBBcmUgdGhlIFdvcmxkLm1wMw",
+      "url": "/music/We%20Are%20the%20World/We%20Are%20the%20World.mp3",
+      "title": "We Are the World",
+      "artist": "U.S.A. for Africa",
+      "album": "We Are the World - Single",
+      "duration": 427.368,
+      "coverUrl": "/music/We%20Are%20the%20World/We%20Are%20the%20World_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "V2hhdCBZb3UgV29uJ3QgRG8gZm9yIExvdmUvV2hhdCBZb3UgV29uJ3QgRG8gZm9yIExvdmUubXAz",
+      "url": "/music/What%20You%20Won't%20Do%20for%20Love/What%20You%20Won't%20Do%20for%20Love.mp3",
+      "title": "What You Won't Do for Love",
+      "artist": "Bobby Caldwell",
+      "album": "What You Won't Do for Love",
+      "duration": 286.536,
+      "coverUrl": "/music/What%20You%20Won't%20Do%20for%20Love/What%20You%20Won't%20Do%20for%20Love_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "d2lraXBlZGlhIGdlbmVyYXRpb24vd2lraXBlZGlhIGdlbmVyYXRpb24ubXAz",
+      "url": "/music/wikipedia%20generation/wikipedia%20generation.mp3",
+      "title": "wikipedia generation",
+      "artist": "Corn Wave",
+      "album": "some junk tapes from outer space",
+      "duration": 160.848,
+      "coverUrl": "/music/wikipedia%20generation/wikipedia%20generation_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "WUFNQU5BSUFNRSBGTXYoSW5zdHJ1bWVudGFsKS9ZQU1BTkFJQU1FIEZNdihJbnN0cnVtZW50YWwpLm1wMw",
+      "url": "/music/YAMANAIAME%20FMv(Instrumental)/YAMANAIAME%20FMv(Instrumental).mp3",
+      "title": "YAMANAIAME <FMv>(Instrumental)",
+      "artist": "澤野弘之",
+      "album": "劇場版「進撃の巨人」後編~自由の翼~エンディングテーマ theDOGS produced by 澤野弘之 - EP",
+      "duration": 265.584,
+      "coverUrl": "/music/YAMANAIAME%20FMv(Instrumental)/YAMANAIAME%20FMv(Instrumental)_cover.jpg",
+      "lrcUrl": null
+    },
+    {
+      "id": "WUFNQU5BSUFNRSBGTXYvWUFNQU5BSUFNRSBGTXYubXAz",
+      "url": "/music/YAMANAIAME%20FMv/YAMANAIAME%20FMv.mp3",
+      "title": "YAMANAIAME <FMv>",
+      "artist": "澤野弘之",
+      "album": "劇場版「進撃の巨人」後編~自由の翼~エンディングテーマ theDOGS produced by 澤野弘之 - EP",
+      "duration": 268.2,
+      "coverUrl": "/music/YAMANAIAME%20FMv/YAMANAIAME%20FMv_cover.jpg",
       "lrcUrl": null
     }
   ],
-  "count": 2,
-  "generated": "2026-06-06T11:28:21.912Z"
+  "count": 142,
+  "generated": "2026-06-07T10:55:39.172Z"
 }

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "manifest": "node scripts/generate-manifest.cjs",
-    "dev": "node scripts/generate-manifest.cjs && vite",
+    "dev": "node scripts/dev.cjs",
     "build": "node scripts/generate-manifest.cjs && tsc -b && vite build",
     "preview": "vite preview"
   },
